@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Pooja Shukla!
+### 🎓 BCA Student | Python, NLP & Machine Learning Enthusiast
 
-<!--
-**poojashukla-bca/poojashukla-bca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! Here I share my academic software development and Artificial Intelligence projects.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Project: AI-Powered Resume Screening & Ranking System
+An intelligent automated candidate shortlisting web application built using **Python**, **Natural Language Processing (NLP)**, **TF-IDF Vectorization**, **Cosine Similarity**, and **Streamlit**.
+
+- **🔗 Project Repository:** [View Source Code & Documentation](https://github.com)
+- **⚙️ Core Tech Stack:** `Python` • `Streamlit` • `Scikit-Learn` • `PyPDF2` • `Pandas`
+- **✨ Key Highlights:** Automated PDF parsing, real-time candidate match scoring (%), skill gap analysis, and visual ranking charts.
+
+---
+
+### 🛠️ Technical Skills
+- **Programming:** Python, SQL, HTML/CSS
+- **AI & Data Science:** Natural Language Processing (NLP), TF-IDF, Cosine Similarity, Pandas
+- **Tools & Frameworks:** Streamlit, Git, GitHub, VS Code
