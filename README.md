@@ -1,4 +1,4 @@
-# 👋 Hi, we are Pooja, Sonak and Shakshi!
+# 👋 Hi, we are Pooja, Sonak and Sakshi!
 ### 🎓 BCA Student | Python, NLP & Machine Learning Enthusiast
 
 Welcome to our GitHub profile! Here We share my academic software development and Artificial Intelligence projects.
